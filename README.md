@@ -1,1 +1,0 @@
-# Assignment-7---Python-QT
