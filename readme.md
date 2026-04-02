@@ -47,3 +47,6 @@ The program demonstrates:
    ```bash
    pip install PySide6
 2. Run code in IDE
+
+## Issues encountered
+- none
